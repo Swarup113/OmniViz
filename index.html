@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OmniViz — ML Data Visualization Platform</title>
+  <link rel="stylesheet" href="css/landing.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Omni<span class="logo-viz">Viz</span></a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how">Process</a>
+        <a href="app.html" class="btn-nav">Launch App →</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#features">Features</a>
+      <a href="#formats">Formats</a>
+      <a href="#how">Process</a>
+      <a href="app.html" class="btn-nav">Launch App →</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-blob blob1"></div>
+      <div class="hero-blob blob2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">ML Classification · Data Visualization</div>
+      <h1 class="hero-title">
+        Turn Raw Data Into<br/>
+        <em>Intelligent Visuals</em>
+      </h1>
+      <p class="hero-sub">
+        Upload classification datasets, explore distributions, and generate publication-ready charts — entirely in your browser.
+      </p>
+      <div class="hero-cta">
+        <a href="app.html" class="btn-primary">Start Visualizing</a>
+        <a href="#features" class="btn-ghost">Explore Features ↓</a>
+      </div>
+      <div class="hero-meta">
+        <span>✓ No sign-up</span><span>✓ Browser-only</span><span>✓ Export-ready</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="chart-preview">
+        <div class="chart-bar" style="--h:65%;--c:#3B82F6;--d:0s">Class A</div>
+        <div class="chart-bar" style="--h:90%;--c:#10B981;--d:.1s">Class B</div>
+        <div class="chart-bar" style="--h:45%;--c:#F59E0B;--d:.2s">Class C</div>
+        <div class="chart-bar" style="--h:78%;--c:#8B5CF6;--d:.3s">Class D</div>
+        <div class="chart-bar" style="--h:55%;--c:#EF4444;--d:.4s">Class E</div>
+      </div>
+      <div class="scatter-preview">
+        <svg viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="40" cy="120" r="5" fill="#3B82F6" opacity=".8"/>
+          <circle cx="55" cy="100" r="5" fill="#3B82F6" opacity=".8"/>
+          <circle cx="35" cy="110" r="5" fill="#3B82F6" opacity=".8"/>
+          <circle cx="65" cy="115" r="5" fill="#3B82F6" opacity=".8"/>
+          <circle cx="50" cy="95" r="5" fill="#3B82F6" opacity=".8"/>
+          <circle cx="120" cy="50" r="5" fill="#10B981" opacity=".8"/>
+          <circle cx="140" cy="40" r="5" fill="#10B981" opacity=".8"/>
+          <circle cx="130" cy="60" r="5" fill="#10B981" opacity=".8"/>
+          <circle cx="155" cy="45" r="5" fill="#10B981" opacity=".8"/>
+          <circle cx="145" cy="70" r="5" fill="#10B981" opacity=".8"/>
+          <circle cx="90" cy="80" r="5" fill="#F59E0B" opacity=".8"/>
+          <circle cx="100" cy="90" r="5" fill="#F59E0B" opacity=".8"/>
+          <circle cx="85" cy="70" r="5" fill="#F59E0B" opacity=".8"/>
+          <circle cx="110" cy="75" r="5" fill="#F59E0B" opacity=".8"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-label">Core Features</div>
+      <h2 class="section-title">Everything You Need for<br/>ML Data Exploration</h2>
+
+      <div class="features-grid">
+        <div class="feature-card feature-card--large">
+          <div class="fc-icon">◈</div>
+          <h3>Multi-Format Ingestion</h3>
+          <p>Load datasets from <strong>CSV</strong>, <strong>JSON</strong>, or <strong>Excel (XLS/XLSX)</strong>. Parsed instantly in the browser — no data leaves your machine.</p>
+          <div class="fc-tags">
+            <span>CSV</span><span>JSON</span><span>XLS/XLSX</span>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="fc-icon">◉</div>
+          <h3>Instant Data Preview</h3>
+          <p>Row/column counts, first 5 rows, smart column truncation for wide datasets.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="fc-icon">◎</div>
+          <h3>6 Chart Types</h3>
+          <p>Bar, Line, Scatter, Pie, Donut, and Radar — with interactive hover states and legend toggles.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="fc-icon">⬡</div>
+          <h3>Custom Axis Labels</h3>
+          <p>Select any column as X or Y axis, optimized for ML label columns and class-distribution insight.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="fc-icon">◇</div>
+          <h3>Export Charts</h3>
+          <p>Download any chart as <strong>PNG</strong> or <strong>JPG</strong>, ready for reports and papers.</p>
+        </div>
+
+        <div class="feature-card feature-card--large feature-card--accent">
+          <div class="fc-icon">⬢</div>
+          <h3>Sample Dataset Included</h3>
+          <p>A built-in Iris classification dataset is preloaded — explore all features without uploading anything.</p>
+          <a href="app.html" class="btn-card">Try with Sample Data →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="howit" id="how">
+    <div class="container">
+      <div class="section-label">How It Works</div>
+      <h2 class="section-title">Three Steps to Insight</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Upload Your Dataset</h3>
+          <p>Drag & drop or click to browse. OmniViz accepts CSV, JSON, and XLS/XLSX files and parses them instantly in your browser.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>Configure Your Chart</h3>
+          <p>Pick a chart type, assign columns to axes, and the visualization renders immediately.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Export & Share</h3>
+          <p>Download as PNG or JPG — ready for reports, papers, or presentations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+<section class="cta-section" style="text-align: center;">
+  <a href="app.html" class="btn-primary btn-large">Get Started</a>
+</section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="footer-brand">Omni<span class="logo-viz">Viz</span></a>
+      <div class="footer-copy">
+        © <span id="footerYear"></span> <a href="https://github.com/Swarup113" target="_blank" rel="noopener">Swarup Dewanjee</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/landing.js"></script>
+</body>
+</html>
