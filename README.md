@@ -1,7 +1,7 @@
 # OmniViz
 
 ## Overview
-**OmniViz** is a sleek, browser-based data visualization platform built specifically for ML classification datasets. It allows you to upload files, explore data distributions, and generate publication-ready charts directly in your browser. With zero server-side processing, your data remains completely private.
+**OmniViz** is a browser-based data visualization platform built specifically for ML classification datasets. It allows users to upload files, explore data distributions, and generate publication-ready charts directly in the browser. With zero server-side processing, the data remains completely private.
 
 ---
 
